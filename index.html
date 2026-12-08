@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeu de mémoire</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Jeu de mémoire</h1>
+  <div class="stats" aria-live="polite">
+    <div class="stat"><span>Coups</span><strong id="moves">0</strong></div>
+    <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+    <div class="stat"><span>Temps</span><strong id="time">00:00</strong></div>
+  </div>
+  <p class="status" id="status" aria-live="polite"></p>
+  <div class="board" id="board" role="group" aria-label="Plateau de cartes"></div>
+  <div class="actions"><button class="btn" id="restart" type="button">Recommencer</button></div>
+</main>
+
+<div class="overlay" id="win" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+  <div class="dialog">
+    <h2 id="winTitle">Bravo !</h2>
+    <div class="stars" id="winStars" aria-hidden="true"></div>
+    <p>Toutes les paires sont trouvées en <b id="winMoves">0</b> coups et <b id="winTime">00:00</b>.<br>Score final : <b id="winScore">0</b></p>
+    <p id="winMsg"></p>
+    <button class="btn" id="again" type="button">Rejouer</button>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
